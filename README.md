@@ -19,7 +19,7 @@ Sou estudante de **Licenciatura em Computação na UFRA** (20 anos, Ananindeua-P
 
 - Co-criador na **[KuroLogic](https://github.com/KuroLogic)**, desenvolvendo sistemas web e desktop, automações Multi-IA e experiências interativas em Web 3D.
 - Pesquisador na **[ufxa](https://github.com/ufxa)**, explorando **Aprendizado Federado**, **Segurança de Redes** e **Privacidade Diferencial**.
-- Experiência prática com desenvolvimento full-stack, bancos de dados, Linux/macOS e diagnóstico/manutenção de hardware.
+- Experiência prática com desenvolvimento full-stack, bancos de dados, Linux/macOS, SaaS e desenvolvimento de jogos.
 
 ---
 
