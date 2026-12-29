@@ -4,7 +4,7 @@
 
 **Estudante de Licenciatura em Computação na UFRA · Do Hardware ao Software**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Leonam_Tsutsumi-3B6BFF?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0b0a24)](https://www.linkedin.com/in/leonam-tsutsumi-487a762a4/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Leonam_Tsutsumi-3B6BFF?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0b0a24)](https://www.linkedin.com/in/leonam-yoshiaki-albuquerque-tsutsumi-487a762a4/)
 [![KuroLogic](https://img.shields.io/badge/Org-KuroLogic-7C5CFF?style=for-the-badge&logo=github&logoColor=white&labelColor=0b0a24)](https://github.com/KuroLogic)
 [![ufxa](https://img.shields.io/badge/Pesquisa-ufxa-A78BFA?style=for-the-badge&logo=github&logoColor=white&labelColor=0b0a24)](https://github.com/ufxa)
 [![Localização](https://img.shields.io/badge/Ananindeua--PA-Brasil-34D399?style=for-the-badge&labelColor=0b0a24)](#sobre-mim)
@@ -55,5 +55,5 @@ Sou estudante de **Licenciatura em Computação na UFRA** (20 anos, Ananindeua-P
 ---
 
 <div align="center">
-  <sub>Conecte-se pelo <a href="https://www.linkedin.com/in/leonam-tsutsumi-487a762a4/">LinkedIn</a> ou conheça a <a href="https://github.com/KuroLogic">KuroLogic</a>.</sub>
+  <sub>Conecte-se pelo <a href="https://www.linkedin.com/in/leonam-yoshiaki-albuquerque-tsutsumi-487a762a4/">LinkedIn</a> ou conheça a <a href="https://github.com/KuroLogic">KuroLogic</a>.</sub>
 </div>
